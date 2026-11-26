@@ -1,0 +1,57 @@
+{
+  "case_id": "case_violation_open_01",
+  "entries": [
+    {
+      "seq": 1,
+      "op": "register_source",
+      "ack": "source",
+      "source_id": "src_v3",
+      "version": 1,
+      "content_sha256": "ee"
+    },
+    {
+      "seq": 2,
+      "op": "prepare",
+      "ack": "prepare",
+      "write_id": "wr_v3",
+      "digest_id": "dg_v3",
+      "source_id": "src_v3",
+      "partition": "p1",
+      "round_no": 1
+    },
+    {
+      "seq": 3,
+      "op": "commit",
+      "ack": "commit",
+      "write_id": "wr_v3"
+    },
+    {
+      "seq": 4,
+      "op": "publish",
+      "ack": "publish",
+      "write_id": "wr_v3",
+      "receipt_id": "rc_v3",
+      "source_id": "src_v3",
+      "digest_id": "dg_v3",
+      "reason": "先发布"
+    },
+    {
+      "seq": 5,
+      "op": "revoke",
+      "ack": "revoke",
+      "source_id": "src_v3",
+      "reason": "撤销"
+    },
+    {
+      "seq": 6,
+      "op": "open",
+      "ack": "open",
+      "source_id": "src_v3",
+      "digest_id": "dg_v3",
+      "approver_id": "ap_v3",
+      "policy_id": "pol_v3",
+      "allowed": true,
+      "reason": "撤销后仍放行，违规"
+    }
+  ]
+}

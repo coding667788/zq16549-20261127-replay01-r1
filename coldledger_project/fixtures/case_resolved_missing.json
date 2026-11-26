@@ -1,0 +1,37 @@
+{
+  "case_id": "case_resolved_01",
+  "entries": [
+    {
+      "seq": 1,
+      "op": "register_source",
+      "ack": "source",
+      "source_id": "src_r1",
+      "version": 1,
+      "content_sha256": "cc"
+    },
+    {
+      "seq": 2,
+      "op": "prepare",
+      "write_id": "wr_r1",
+      "digest_id": "dg_r1",
+      "source_id": "src_r1",
+      "partition": "p1",
+      "round_no": 1
+    },
+    {
+      "seq": 3,
+      "op": "commit",
+      "write_id": "wr_r1"
+    },
+    {
+      "seq": 4,
+      "op": "publish",
+      "ack": "publish",
+      "write_id": "wr_r1",
+      "receipt_id": "rc_r1",
+      "source_id": "src_r1",
+      "digest_id": "dg_r1",
+      "reason": "高边界确认补齐前序缺失"
+    }
+  ]
+}

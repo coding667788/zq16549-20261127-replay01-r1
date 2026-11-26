@@ -1,0 +1,29 @@
+{
+  "case_id": "case_unconfirmable_01",
+  "entries": [
+    {
+      "seq": 1,
+      "op": "register_source",
+      "source_id": "src_u1",
+      "version": 1,
+      "content_sha256": "bb"
+    },
+    {
+      "seq": 2,
+      "op": "prepare",
+      "ack": "prepare",
+      "write_id": "wr_u1",
+      "digest_id": "dg_u1",
+      "source_id": "src_u1",
+      "partition": "p1",
+      "round_no": 1,
+      "approver_id": "ap_u1",
+      "policy_id": "pol_u1"
+    },
+    {
+      "seq": 3,
+      "op": "commit",
+      "write_id": "wr_u1"
+    }
+  ]
+}

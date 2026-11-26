@@ -1,0 +1,16 @@
+{
+  "fixture_version": "1",
+  "cases": [
+    "safe",
+    "unconfirmable",
+    "resolved_missing",
+    "violation_double_publish",
+    "violation_open_after_revoke"
+  ],
+  "crash_scenarios": [
+    "crash_after_prepare",
+    "crash_after_commit",
+    "crash_during_recovery"
+  ],
+  "shared_source_scenario": "shared_source_revoke_ordering"
+}

@@ -1,0 +1,56 @@
+{
+  "case_id": "case_safe_01",
+  "entries": [
+    {
+      "seq": 1,
+      "op": "register_source",
+      "ack": "source",
+      "source_id": "src_x1",
+      "version": 1,
+      "content_sha256": "aa"
+    },
+    {
+      "seq": 2,
+      "op": "register_approver",
+      "ack": "source",
+      "approver_id": "ap_x1"
+    },
+    {
+      "seq": 3,
+      "op": "register_policy",
+      "ack": "source",
+      "policy_id": "pol_x1",
+      "policy_digest": "pd1"
+    },
+    {
+      "seq": 4,
+      "op": "prepare",
+      "ack": "prepare",
+      "write_id": "wr_x1",
+      "digest_id": "dg_x1",
+      "source_id": "src_x1",
+      "partition": "p1",
+      "round_no": 1,
+      "approver_id": "ap_x1",
+      "policy_id": "pol_x1"
+    },
+    {
+      "seq": 5,
+      "op": "commit",
+      "ack": "commit",
+      "write_id": "wr_x1",
+      "digest_id": "dg_x1",
+      "source_id": "src_x1"
+    },
+    {
+      "seq": 6,
+      "op": "publish",
+      "ack": "publish",
+      "write_id": "wr_x1",
+      "receipt_id": "rc_x1",
+      "source_id": "src_x1",
+      "digest_id": "dg_x1",
+      "reason": "全部确认，安全"
+    }
+  ]
+}
